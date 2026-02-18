@@ -81,6 +81,7 @@ export class User implements OnInit {
       this.cdr.detectChanges();
       // console.log('edit user data ', this.modelUser)
     })
+    this.cdr.detectChanges();
   }
   deleteUser(id: number) {
     alert("delete user id:" + id);
